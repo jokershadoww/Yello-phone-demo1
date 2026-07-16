@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.yellowphone.store/sitemap.xml

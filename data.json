@@ -1,0 +1,40 @@
+{
+  "contactInfo": {
+    "phone": "716-322-5555",
+    "address": "2756 Bailey Ave, Buffalo, New York",
+    "email": "info@yellowphone.com"
+  },
+  "promotions": [
+    {
+      "id": "promo1",
+      "text": "20% Off All Phone Repairs",
+      "active": true
+    },
+    {
+      "id": "promo2",
+      "text": "Free Screen Protector with Any Repair",
+      "active": true
+    },
+    {
+      "id": "promo3",
+      "text": "Same Day Service Available",
+      "active": true
+    }
+  ],
+  "announcementBar": {
+    "text": "🎉 Special Offer: 20% Off All Repairs This Week! 🎉",
+    "active": true
+  },
+  "carouselImages": [
+    {
+      "id": "img1",
+      "src": "/images/hero1.svg",
+      "alt": "Phone Repair Service"
+    },
+    {
+      "id": "img2",
+      "src": "/images/hero2.svg",
+      "alt": "Activations & Accessories"
+    }
+  ]
+}
